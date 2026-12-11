@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CDGI — Chameli Devi Group of Institutions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Strip -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Chameli Devi Group of Institutions (CDGI), Indore</span>
+      <a href="#admission" class="topbar-link">Apply Now</a>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <img src="images/logooo.png" alt="CDGI logooo" class="site-logo" />
+        <span class="brand-text">
+          <strong>Chameli Devi Group of Institutions</strong>
+          <small>Indore, Madhya Pradesh</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+
+      <nav class="nav" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#courses" class="nav-link">Courses</a>
+        <a href="#spaces" class="nav-link">Classrooms, Labs &amp; Library</a>
+        <a href="#campus" class="nav-link">Campus</a>
+        <a href="#admission" class="nav-link nav-cta">Apply Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Home Section -->
+  <section class="hero" id="home">
+    <div class="container two-grid align-center">
+      <div>
+        <p class="eyebrow">Since 2006</p>
+        <h1>Chameli Devi Group of Institutions</h1>
+        <p class="muted-text">
+          A student-focused institution offering engineering, computing, and management
+          programs with regular classes, practical labs, library resources, and campus life.
+        </p>
+        <div class="btn-group">
+          <a href="#courses" class="btn btn-primary">Explore Courses</a>
+          <a href="#admission" class="btn btn-light">Apply Now</a>
+        </div>
+      </div>
+
+      <div class="img-card">
+        <img src="images/campus-building.jpg.jpeg" alt="CDGI campus-building" class="hero-img" />
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="sec-head">
+        <h2>About Us</h2>
+        <p class="muted-text">
+          Chameli Devi Group of Institutions (CDGI) is associated with the Agarwal Group and
+          focuses on technical and professional education along with practical learning and
+          student growth.
+        </p>
+      </div>
+
+      <div class="grid-4">
+        <div class="info-card">
+          <span class="pill-badge">2006</span>
+          <h3>Established 2006</h3>
+          <p>Academic journey rooted in structured education and student support.</p>
+        </div>
+
+        <div class="info-card">
+          <span class="pill-badge">NBA</span>
+          <h3>NBA</h3>
+          <p>National Board of Accreditation recognition for eligible programs.</p>
+        </div>
+
+        <div class="info-card">
+          <span class="pill-badge">NAAC</span>
+          <h3>NAAC</h3>
+          <p>Institutional quality assessment and accreditation badge.</p>
+        </div>
+
+        <div class="info-card">
+          <span class="pill-badge">Agarwal Group</span>
+          <h3>Agarwal Group</h3>
+          <p>Part of the Agarwal Group educational initiative.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section class="section section-alt" id="courses">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Courses</h2>
+        <p class="muted-text">
+          Filter programs or click <strong>Details</strong> to see duration, eligibility, and fee reference note.
+        </p>
+      </div>
+
+      <div class="filter-bar" id="courseFilters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ug">B.Tech (UG)</button>
+        <button class="filter-btn" data-filter="pg">MCA / M.Tech / MBA</button>
+      </div>
+
+      <div class="grid-3" id="coursesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Classrooms, Labs & Library Section -->
+  <section class="section" id="spaces">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Classrooms, Laboratories &amp; Library</h2>
+        <p class="muted-text">Key spaces supporting daily lectures, practicals, and study.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="info-card no-pad">
+          <img src="images/classroom.jpg.jpeg" alt="CDGI Classroom" class="card-img" />
+          <div class="card-pad">
+            <h3>Classrooms</h3>
+            <p>Spaces for regular lectures, discussions, notes, and subject presentations.</p>
+            <small class="slot-note">Image slot:<code>images/classroom.jpg.jpeg</code></small>
+          </div>
+        </article>
+
+        <article class="info-card no-pad">
+          <img src="images/labs.jpg" alt="CDGI Laboratories" class="card-img" />
+          <div class="card-pad">
+            <h3>Laboratories</h3>
+            <p>Hands-on lab sessions for coding, experiments, and technical project work.</p>
+            <small class="slot-note">Image slot: <code>images/labs.jpg</code></small>
+          </div>
+        </article>
+
+        <article class="info-card no-pad">
+          <img src="images/library.jpeg" alt="CDGI Library" class="card-img" />
+          <div class="card-pad">
+            <h3>Library</h3>
+            <p>Textbooks, reference books, journals, and reading space for study and exams.</p>
+            <small class="slot-note">Image slot: <code>images/library.jpg</code></small>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Campus Section -->
+  <section class="section section-alt" id="campus">
+    <div class="container two-grid align-center">
+      <div>
+        <h2>Campus</h2>
+        <p class="muted-text">
+          Our campus brings together teaching spaces, labs, library access, and student
+          activities in a clean, approachable environment.
+        </p>
+        <ul class="clean-list">
+          <li>Engineering building for classes, labs, and department work</li>
+          <li>Student clubs, events, and everyday campus activities</li>
+          <li>Simple admission enquiry and student guidance</li>
+        </ul>
+      </div>
+
+      <div class="img-card">
+        <img src="images/campus cdgi.jpeg" alt="CDGI Campus" class="hero-img" />
+        <p class="img-caption">Image slot: <code>images/campus cdgi.jpeg</code></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admission Form Section -->
+  <section class="section" id="admission">
+    <div class="container two-grid align-start">
+      <div>
+        <h2>Admission Form — Apply Now</h2>
+        <p class="muted-text">
+          Fill out this form to note your course interest and enquiry details.
+        </p>
+      </div>
+
+      <form class="form-card" id="admissionForm" novalidate>
+        <div class="field">
+          <label for="stuName">Full Name *</label>
+          <input type="text" id="stuName" placeholder="Enter your name" required />
+          <small class="err-text" id="errName"></small>
+        </div>
+
+        <div class="two-col">
+          <div class="field">
+            <label for="stuPhone">Phone Number *</label>
+            <input type="tel" id="stuPhone" placeholder="10-digit mobile number" required />
+            <small class="err-text" id="errPhone"></small>
+          </div>
+
+          <div class="field">
+            <label for="stuEmail">Email Address *</label>
+            <input type="email" id="stuEmail" placeholder="name@example.com" required />
+            <small class="err-text" id="errEmail"></small>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="stuCourse">Course</label>
+          <select id="stuCourse">
+            <option value="B.Tech — Computer Science & Engineering (CSE)">B.Tech — Computer Science &amp; Engineering (CSE)</option>
+            <option value="B.Tech — AI & Data Science">B.Tech — AI &amp; Data Science</option>
+            <option value="B.Tech — AI & Machine Learning">B.Tech — AI &amp; Machine Learning</option>
+            <option value="B.Tech — Information Technology (IT)">B.Tech — Information Technology (IT)</option>
+            <option value="B.Tech — Civil & Mechanical Engineering">B.Tech — Civil &amp; Mechanical Engineering</option>
+            <option value="MCA / M.Tech / MBA">MCA / M.Tech / MBA</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="stuNote">Message (Optional)</label>
+          <textarea id="stuNote" rows="3" placeholder="Any note or question..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary full-w">Apply Now</button>
+        <p class="success-text" id="formSuccess" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>CDGI — Chameli Devi Group of Institutions</span>
+      <a href="#top" class="back-top">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Course Details Modal -->
+  <div class="modal-overlay" id="courseModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <span class="pill-badge" id="modalBadge">COURSE</span>
+      <h3 id="modalTitle">Course Title</h3>
+      <p id="modalDesc" class="modal-desc"></p>
+      <div class="modal-box">
+        <p><strong>Duration:</strong> <span id="modalDuration"></span></p>
+        <p><strong>Eligibility:</strong> <span id="modalEligibility"></span></p>
+        <p><strong>Fee Reference:</strong> <span id="modalFeeRef"></span></p>
+      </div>
+      <div class="btn-group">
+        <button type="button" class="btn btn-primary" id="modalApplyBtn">Apply Now</button>
+        <button type="button" class="btn btn-light" id="modalCloseBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
